@@ -36,7 +36,7 @@ namespace artifact.service.domain.Repositories.Files
             throw new NotImplementedException();
         }
 
-        public Task<UploadItem?> GetAsync(Expression<Func<UploadItem, bool>> predicate, bool asNoTracking = true, CancellationToken ct = default)
+        public Task<UploadItem?> GetAsync(Expression<Func<UploadItem, bool>> predicate, CancellationToken ct = default)
         {
             throw new NotImplementedException();
         }
